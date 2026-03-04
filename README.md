@@ -14,7 +14,7 @@ This organization contains projects maintained by **Artem Lvov (@alvoff)** — S
 
 For a complete overview of all projects, tools, research, and write-ups:
 
-👉 https://github.com/alvoff/portfolio
+👉 https://github.com/alvoff/portfolio/
 
 ---
 
